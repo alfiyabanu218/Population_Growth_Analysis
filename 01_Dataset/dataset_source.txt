@@ -1,0 +1,24 @@
+Dataset Name: Projected Population In Numbers (Part B)
+Dataset Platform: AIKosh (IndiaAI)
+Original Dataset Source URL: https://aikosh.indiaai.gov.in/web/datasets/details/projected_population_in_numbers_part_b.html
+
+Local Dataset Files:
+- Original Raw File: 01_Dataset/Projected_Population_In_Numbers_b(1).csv
+- Standard Raw Copy: 01_Dataset/raw_dataset.csv (exact unmodified copy of Projected_Population_In_Numbers_b(1).csv)
+- Cleaned Taluk/District Dataset: 01_Dataset/cleaned_dataset.csv (235 taluk/district rows; State_Total separated)
+
+Project Details:
+- Project Title: Analysis of Population Growth and Future Population Trends Using Data Science
+- Course: Data Science (M23BCA503)
+- Semester: V Semester
+- Department: Computer Science and Engineering (Artificial Intelligence)
+- College: Maharaja Institute of Technology Mysore
+- Academic Year: 2026–2027
+- Team Members:
+  1. Alfiya Banu
+  2. Anam Zaynah
+
+Important Notes:
+- The raw CSV file is preserved without modification.
+- Values represent projected population numbers (2017–2023), not verified decennial census observations.
+- The State_Total aggregate row is excluded from taluk/district-level analysis and analysed separately.

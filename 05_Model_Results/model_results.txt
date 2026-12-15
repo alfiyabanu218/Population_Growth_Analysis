@@ -1,0 +1,24 @@
+POPULATION GROWTH ANALYSIS - MODEL TRAINING & EVALUATION SUMMARY
+====================================================================
+Training records (2019-2022): 940
+Testing records  (2023):      235
+Features used:                Prev_Year_Pop, Lag1_Change, Year
+
+Linear Regression Parameters:
+  Intercept: -145685.5861
+  Prev_Year_Pop: 1.030193
+  Lag1_Change: 0.241925
+  Year: 69.637243
+
+Evaluation Metrics:
+                             Model             Split      MAE          MSE      RMSE       R2
+                 Linear Regression Train (2019-2022)  4626.44 2.511906e+08  15848.99 0.999115
+                 Linear Regression       Test (2023) 33493.17 1.322521e+10 115000.89 0.955918
+Last-Year Baseline (Prev_Year_Pop)       Test (2023) 31002.39 1.146423e+10 107071.16 0.961788
+
+Interpretation Notes:
+- All metrics are computed on actual held-out 2023 projected values.
+- State_Total is excluded from district-level model training and evaluation.
+- Errors in 2023 reflect real administrative boundary splits (7 taluks moving
+  from 0 to positive values and parent taluks dropping accordingly) plus
+  large urban shifts (e.g., Bangalore North/South/East).
